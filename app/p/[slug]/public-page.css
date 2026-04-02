@@ -1,0 +1,82 @@
+/* ═══════════════════════════════════════
+   PUBLIC PAGE — Desktop + Mobile
+   ═══════════════════════════════════════ */
+
+/* ── Desktop ── */
+.public-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.public-canvas {
+  width: 1200px;
+  position: relative;
+  min-height: 100vh;
+}
+
+.public-block-wrapper {
+  position: absolute;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* ── Mobile ── */
+.public-page--mobile {
+  flex-direction: column;
+}
+
+.public-canvas--mobile {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  gap: 12px;
+}
+
+.public-block--mobile {
+  width: 100% !important;
+  max-width: 100%;
+  height: auto !important;
+  min-height: 40px;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Mobile headings */
+.public-block--mobile h1 {
+  font-size: 28px !important;
+  line-height: 1.2 !important;
+}
+
+.public-block--mobile h2 {
+  font-size: 22px !important;
+  line-height: 1.3 !important;
+}
+
+.public-block--mobile h3 {
+  font-size: 18px !important;
+}
+
+/* Mobile buttons look tappable */
+.public-block--mobile a {
+  padding: 14px 20px;
+  min-height: 50px;
+  border-radius: 10px;
+}
+
+/* Mobile images */
+.public-block--mobile img {
+  width: 100%;
+  height: auto !important;
+  border-radius: 8px;
+}
+
+/* Mobile paragraphs */
+.public-block--mobile p {
+  font-size: 15px;
+  line-height: 1.7;
+}
